@@ -1,6 +1,6 @@
 import express from 'express';
 import cors from 'cors';
-import dotenv from './Config.js/db';
+import dotenv from './Config/db.js';
 import { connect } from 'mongoose';
 
 dotenv.config();
