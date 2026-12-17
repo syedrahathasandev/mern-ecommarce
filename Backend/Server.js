@@ -1,25 +1,25 @@
-import express from 'express';
-import cors from 'cors';
-import dotenv from './Config/db.js';
-import { connect } from 'mongoose';
+// import express from 'express';
+// import cors from 'cors';
+// import dotenv from './Config/db.js';
+// import { connect } from 'mongoose';
 
-dotenv.config();
-
-
-const app = express();
-
-app.use(cors());
-app.use(express.json());
+// dotenv.config();
 
 
-app.get('/', (req, res) => {
-    res.send('API is running....');
-});
+// const app = express();
+
+// app.use(cors());
+// app.use(express.json());
 
 
-connectDB();
+// app.get('/', (req, res) => {
+//     res.send('API is running....');
+// });
 
 
-app.listen(5001, () =>{
-    console.log('Server is running on port 5001');
-});
+// connectDB();
+
+
+// app.listen(5001, () =>{
+//     console.log('Server is running on port 5001');
+// });
